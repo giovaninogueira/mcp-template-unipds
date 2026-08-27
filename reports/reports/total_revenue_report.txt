@@ -1,0 +1,14 @@
+Sales Revenue Report
+=====================
+
+Total Revenue: $71.33
+
+Breakdown:
+- Shampoo: $10.99
+- Soap: $5.49
+- Toothpaste: $3.99
+- Rice: $22.90
+- Beans (4 units): $27.96
+
+Total number of transactions: 8
+Report generated: 2024-01-01
